@@ -20,3 +20,54 @@ Our Application will reduce the various barriers of a tourist to travel around t
 **Wireframes and Mockups:**
 **Below are the screenshots for the wireframes and Mockups:**
 
+**Architecture Diagrams:**
+
+**Testing: Tested the application with the below use cases**
+
+**Implementation:**
+Created application in WebStorm which has login page and registration page where user can register to use the services provided in the application and also used Google API for sign of user with ease and IBM text to text language conversion. 
+
+Below are the steps involved in creating the application
+1.Created a project in WebStorm and created Google and IBM text to text language conversion API keys so that we can use in the project to use various services.
+2.Created a login page for the user to login and use the various services provided in the application.
+3.If the use is new to the application or never used the application he should register using registration page or user can login using Google account.
+
+**Google Login:**
+We used Google API for using login into the application using Google username and password to make life easy.
+
+4.After user login into the application he can use all the services that are available in the application. After login the user will redirects to the main page where user has to select language drop down to enter the text and the language he wants to translate the entered text.
+
+5.After selecting the languages user will enter the translate button to translate the text which he selected do that the local people can read and understand the situation or the intent of tourist is trying to explain. The text boxes will expand automatically as the  user enters the text so that it wouldn’t be confusing for both of them.
+
+6.User can contact for any technical help using contact tab and if he wants to know more details of the application and the details of the development he can use the About tab.
+
+7.After the use of various services in the application user can logout ang he will be redirected to the login page so that he can login again if he wants to.
+
+8.User will be redirected to login page after the logout
+
+**Project Management:**
+**Implementation Status Report:**
+**Work Completed:**
+1.Login Page – Login Page is the first page of the application where user will be able to login with his username and password and if the user is new to the application he can register with register page or he can login using Google.
+Responsibility and Time Taken:
+• Aditya – Designed the Login Page (5 days)
+• Sharath -  Implemented the login page (8 days)
+• Bhanu – Tested the login page (5 days)
+2.Registration Page – New Users will be able to register using the register page where he will he should enter the various details and the basic validations are performed using JavaScript.
+
+**Responsibility and Time Taken:**
+• Aravind – Design and Implementation of the registration page (5 days)
+• Bhanu – Tested the registration page with use cases (5 days)
+
+3. Text to Text Language Translation: User will selects the source language where he enters the text in the source language selected and he will select the language in which the entered text to be converted.
+Responsibility and Time Taken:
+• Aravind – Design, Implementation and Testing of the translation page (5 days).
+
+4.Architecture and Wireframe Diagrams: Describes the various functionality of the application.
+**Responsibility and Time Taken:**
+• Sharath – Designed wireframes, architecture and blueprint of the project (5 days).
+
+5.Class and Sequence Diagrams: Explains the functionality of the application.
+• Aditya - Designed the class and sequence diagrams.
+
+**Sprint Burn Down Chart:**
