@@ -25,7 +25,7 @@ Our Application will reduce the various barriers of a tourist to travel around t
 
 **Architecture Diagrams:**
 
-1. ![Class Diagram](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/WhatsApp%20Image%202018-02-23%20at%2010.49.34%20AM.jpeg)
+1.![Class Diagram](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/WhatsApp%20Image%202018-02-23%20at%2010.49.34%20AM.jpeg)
 
 2.![Sequence Diagram](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/WhatsApp%20Image%202018-02-23%20at%2010.49.34%20AM%20(1).jpeg)
 
