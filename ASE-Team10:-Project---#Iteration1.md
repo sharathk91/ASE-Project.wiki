@@ -1,3 +1,6 @@
+**Project Name: Explore The World**
+Submitted By: Team 10 Aravind Sheri, Sharath Koppu, Aditya Soman, Banu Sudheer
+		
 **Project Goal and Objectives:**
 **Motivation:**
 Traveling the world or visiting an unknown place is    always exiting and very refreshing, because of the various local languages communication is the primary problem and traveling is very hard and it makes life difficult over there. Our Application provides a medium to communicate in any language and various other functionalities to make a tourists life easy
