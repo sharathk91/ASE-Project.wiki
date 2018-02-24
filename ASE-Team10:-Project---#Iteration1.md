@@ -19,31 +19,48 @@ Our Application will reduce the various barriers of a tourist to travel around t
 **Detail Design of Features:**
 **Wireframes and Mockups:**
 **Below are the screenshots for the wireframes and Mockups:**
-
+1.![Login wireframe](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/WhatsApp%20Image%202018-02-23%20at%209.05.12%20PM.jpeg)
+2.![Register wireframe](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/WhatsApp%20Image%202018-02-23%20at%209.11.00%20PM.jpeg)
+3.![Translation mockup](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/WhatsApp%20Image%202018-02-23%20at%209.19.18%20PM.jpeg)
 **Architecture Diagrams:**
+1. ![Class Diagram](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/WhatsApp%20Image%202018-02-23%20at%2010.49.34%20AM.jpeg)
+2.![Sequence Diagram](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/WhatsApp%20Image%202018-02-23%20at%2010.49.34%20AM%20(1).jpeg)
+3.![Architecture Diagram](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/WhatsApp%20Image%202018-02-23%20at%2010.04.57%20PM.jpeg)
 
 **Testing: Tested the application with the below use cases**
+![Testing](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/WhatsApp%20Image%202018-02-23%20at%2010.18.12%20PM.jpeg)
 
 **Implementation:**
 Created application in WebStorm which has login page and registration page where user can register to use the services provided in the application and also used Google API for sign of user with ease and IBM text to text language conversion. 
 
 Below are the steps involved in creating the application
-1.Created a project in WebStorm and created Google and IBM text to text language conversion API keys so that we can use in the project to use various services.
-2.Created a login page for the user to login and use the various services provided in the application.
-3.If the use is new to the application or never used the application he should register using registration page or user can login using Google account.
+1.Created a project in WebStorm and created Google and IBM text to text language conversion API keys so that we can use in the project to use various services
+![Project](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Project.PNG)
+2.Created a login page for the user to login and use the various services provided in the application
+![https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Login.PNG](Login)
+3.If the use is new to the application or never used the application he should register using registration page or user can login using Google account
+![Registeration](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Register.PNG)
 
+![Register Code](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Register_Code.PNG)
 **Google Login:**
 We used Google API for using login into the application using Google username and password to make life easy.
+![Google Login](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Google_Login.PNG)
 
+![Google Login Code](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Google_Login_code.PNG)
 4.After user login into the application he can use all the services that are available in the application. After login the user will redirects to the main page where user has to select language drop down to enter the text and the language he wants to translate the entered text.
+![Language Selections](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Languages_Dropdown.PNG)
 
 5.After selecting the languages user will enter the translate button to translate the text which he selected do that the local people can read and understand the situation or the intent of tourist is trying to explain. The text boxes will expand automatically as the  user enters the text so that it wouldn’t be confusing for both of them.
 
+![Translate](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Translated%20Text.PNG)
 6.User can contact for any technical help using contact tab and if he wants to know more details of the application and the details of the development he can use the About tab.
 
 7.After the use of various services in the application user can logout ang he will be redirected to the login page so that he can login again if he wants to.
 
+![Logout](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Logout.PNG)
+
 8.User will be redirected to login page after the logout
+![Login](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Login.PNG)
 
 **Project Management:**
 **Implementation Status Report:**
@@ -71,3 +88,4 @@ Responsibility and Time Taken:
 • Aditya - Designed the class and sequence diagrams.
 
 **Sprint Burn Down Chart:**
+![Sprint BurnDown Chart](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/WhatsApp%20Image%202018-02-23%20at%208.57.13%20PM.jpeg)
