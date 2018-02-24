@@ -37,7 +37,7 @@ Below are the steps involved in creating the application
 1.Created a project in WebStorm and created Google and IBM text to text language conversion API keys so that we can use in the project to use various services
 ![Project](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Project.PNG)
 2.Created a login page for the user to login and use the various services provided in the application
-![https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Login.PNG](Login)
+![Login](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Login.PNG)
 3.If the use is new to the application or never used the application he should register using registration page or user can login using Google account
 ![Registeration](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/Register.PNG)
 
