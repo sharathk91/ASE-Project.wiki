@@ -173,13 +173,13 @@ Created an application using Ionic framework so that the application is runnable
  
 After login into the application tourist will be able to use various services like text to text translation, image prediction, Google Maps and text to speech.
 
-**1. Login Screen: **
+**1. Login Screen:**
 
 User will be able to login into the application using email authentication provided by Firebase API.
 
 ![Login](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/login.png)
 
-**2. Registration Screen: **
+**2. Registration Screen:**
 
 Registration of a user is done by using by the same login screen, when user provides email and password and clicks register the details will be saved in the Firebase database and the data is fetched when user logins using the email and password set at the time of registration.
 
