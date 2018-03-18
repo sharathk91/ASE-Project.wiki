@@ -229,7 +229,7 @@ Speech tab is used to translate the text that is translated so that the local pe
 **Implementation Status Report:**
 **Work Completed:**
 
-**1. Login Page. **
+**1. Login Page:**
 Login Page is the first page of the application where user will be able to login with his username and password and if the user is new to the application he can register with Firebase email authentication.
 
 **Responsibility and Time Taken:**
