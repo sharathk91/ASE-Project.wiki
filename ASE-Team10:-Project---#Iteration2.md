@@ -228,7 +228,9 @@ Speech tab is used to translate the text that is translated so that the local pe
 **Project Management:**
 **Implementation Status Report:**
 **Work Completed:**
-1. Login Page – Login Page is the first page of the application where user will be able to login with his username and password and if the user is new to the application he can register with Firebase email authentication.
+
+**1. Login Page – **
+Login Page is the first page of the application where user will be able to login with his username and password and if the user is new to the application he can register with Firebase email authentication.
 
 **Responsibility and Time Taken:**
 
@@ -241,6 +243,7 @@ Bhanu – Tested the login and Registration page (5 days)
 User will selects the source language where he enters the text in the source language selected and he will select the language in which the entered text to be converted.
 
 **Responsibility and Time Taken:**
+
 Aravind – Design, Implementation and Testing of the translation page (5 days).
 
 **3. Architecture and Wireframe Diagrams: Describes the various functionality of the application.**
