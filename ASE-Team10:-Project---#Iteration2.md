@@ -222,7 +222,7 @@ OCR plugin is used to extract text from an image so that tourist can take a pict
 
 Visual Recognition is used to get meaningful insights from an image so that tourist will be able to get useful data from an image like a traffic signal which would be useful for better understanding of various situations. User has to choose a file from the device so that he can get insights from the image.
 
-![visual recognition](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/Home.png)
+![visual recognition](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/home_new.png)
 
 ![visual example](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/Screenshot_20180317-232149.png)
 
@@ -240,7 +240,7 @@ This tab is used to translate the text from tourist native language to the prefe
 
 Maps is used to locate the location of the tourist so that he can find and track the movements without opening any other application for his location.
 
-![Maps](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/Home.png)
+![maps](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/home_new.png)
 
 ![Location](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/Location.png)
 
