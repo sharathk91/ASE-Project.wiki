@@ -204,6 +204,8 @@ Registration of a user is done by using by the same login screen, when user prov
 
 Home Page contains all the services of the application and tourist can use all the services that are required.
 
+![](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/home_new.png)
+
 **4. OCR Plugin:**
 
 OCR plugin is used to extract text from an image so that tourist can take a picture of an image and convert the text in the image to editable text. User can take a picture using camera of the device and select an existing image so that he can extract meaningful text from the image.
@@ -226,6 +228,12 @@ Visual Recognition is used to get meaningful insights from an image so that tour
 
 **6. Translation:**
 
+![](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/translate_1.png)
+
+![](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/translate_2.png)
+
+![](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/translate_3.png)
+
 This tab is used to translate the text from tourist native language to the preferred language so that the barrier of communication can be overcome with this service in the application.
 
 **7. Maps:**
@@ -237,6 +245,8 @@ Maps is used to locate the location of the tourist so that he can find and track
 ![Location](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/Location.png)
 
 **8. Speech:**
+
+![speech](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/speech.png)
 
 Speech tab is used to translate the text that is translated so that the local people can understand.
 
