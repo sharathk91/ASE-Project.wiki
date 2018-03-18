@@ -92,27 +92,42 @@ We used Google API for using login into the application using Google username an
 **Implementation Status Report:**
 **Work Completed:**
 
-1.Login Page – Login Page is the first page of the application where user will be able to login with his username and password and if the user is new to the application he can register with register page or he can login using Google.
-**Responsibility and Time Taken:**
-• Aditya – Designed the Login Page (5 days)
-• Sharath -  Implemented the login page (8 days)
-• Bhanu – Tested the login page (5 days)
-2.Registration Page – New Users will be able to register using the register page where he will he should enter the various details and the basic validations are performed using JavaScript.
+**1. Login Page:**
+Login Page is the first page of the application where user will be able to login with his username and password and if the user is new to the application he can register with register page or he can login using Google.
 
 **Responsibility and Time Taken:**
-• Aravind – Design and Implementation of the registration page (5 days)
-• Bhanu – Tested the registration page with use cases (5 days)
 
-3. Text to Text Language Translation: User will selects the source language where he enters the text in the source language selected and he will select the language in which the entered text to be converted.
-Responsibility and Time Taken:
-• Aravind – Design, Implementation and Testing of the translation page (5 days).
+Aditya – Designed the Login Page (5 days)
+Sharath -  Implemented the login page (8 days)
+Bhanu – Tested the login page (5 days)
 
-4.Architecture and Wireframe Diagrams: Describes the various functionality of the application.
+**2.Registration Page**
+
+New Users will be able to register using the register page where he will he should enter the various details and the basic validations are performed using JavaScript.
+
 **Responsibility and Time Taken:**
-• Sharath – Designed wireframes, architecture and blueprint of the project (5 days).
 
-5.Class and Sequence Diagrams: Explains the functionality of the application.
-• Aditya - Designed the class and sequence diagrams.
+Aravind – Design and Implementation of the registration page (5 days)
+Bhanu – Tested the registration page with use cases (5 days)
+
+**3. Text to Text Language Translation: **
+
+User will selects the source language where he enters the text in the source language selected and he will select the language in which the entered text to be converted.
+
+**Responsibility and Time Taken:**
+
+Aravind – Design, Implementation and Testing of the translation page (5 days).
+
+**4.Architecture and Wireframe Diagrams: **
+
+Describes the various functionality of the application.
+
+**Responsibility and Time Taken:**
+Sharath – Designed wireframes, architecture and blueprint of the project (5 days).
+
+**5.Class and Sequence Diagrams: **
+Explains the functionality of the application.
+Aditya - Designed the class and sequence diagrams.
 
 **Sprint Burn Down Chart:**
 ![Sprint BurnDown Chart](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Images/WhatsApp%20Image%202018-02-23%20at%208.57.13%20PM.jpeg)
