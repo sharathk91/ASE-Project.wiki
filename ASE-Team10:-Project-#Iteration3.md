@@ -462,24 +462,28 @@ Aravind – Designed, Implemented and tested the OCR image conversion Page (24 d
 **2. Augmented Reality Application: **
 Developed Augmented Reality application with Vuforia and Unity. This story should be able to detect the signs and convert them into desired language.
 
-**Responsibility and Time Taken:**
+**Responsibility and Time Taken**
 Sharath – Design, Implementation and Testing of the translation page (24 days)
 
-**3. Integrating Augmented Reality with Ionic : **
+**3. Integrating Augmented Reality with Ionic**
 Describes the integration of Augmented Reality Application with Ionic Framework.
 Aditya -  Design, Implementation and Testing the integration of Augmented Reality (24 days)
 
-**4. Unit & Sanity Testing:** 
+**4. Unit & Sanity Testing:* 
 Bhanu – Validated all sanity and unit test cases for the entire application (16 days)
 
-**Concerns:** 
+**Concerns** 
+
 We are facing issues while integrating the Vuforia-Unity application with Ionic framework
 
-**Github References:** 
+**Github References**
+ 
 [Vuforia unity  Integration](https://github.com/yasirkula/UnityIonicIntegration/blob/master/README.md)
 
-**Future Work:** 
+**Future Work** 
+
 Analysing Twitter Social Media content is the pending story and will be completed in future.
 
-**Sprint Burndown Chart:**
+**Sprint Burndown Chart**
+
 ![Sprint 3 burndown](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/sprint%203%20burndown.png)
