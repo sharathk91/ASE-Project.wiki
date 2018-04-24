@@ -324,18 +324,23 @@ Aditya - Designed the class and sequence diagrams.
 **Below are the screenshots for the wireframes and Mockups:**
 
 1. Login Page
+
 ![Login mock](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/login_mock.png)
 
 2. Home Page
+
 ![Home mockup](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/home_mock.png)
 
 3. OCR Plugin
+
 ![Google OCR](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/ocr_mock.png)
 
 4. Language Conversion
+
 ![Translate](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/translate_mock.png)
 
 5. Maps
+
 ![Location](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/location_mock.png)
 
 **Architecture Diagrams:**
