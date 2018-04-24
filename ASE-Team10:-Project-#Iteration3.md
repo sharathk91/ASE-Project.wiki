@@ -364,18 +364,18 @@ After login into the application tourist will be able to use various services li
 User will be able to login into the application using email authentication provided by Firebase API.
 ![login screen](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/main.png)
 
-**2. Registration Screen:**
+**2. Registration Screen**
 Registration of a user is done by using by the same login screen, when user provides email and password and clicks register the details will be saved in the Firebase database and the data is fetched when user logins using the email and password set at the time of registration.
 
 ![login](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/login.png)
 
 ![image uploaded](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/image%20uploaded.png)
 
-**3. Home Page:** 
+**3. Home Page** 
 Home Page contains all the services of the application and tourist can use all the services that are required.
 ![Home screen](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/Home.png)
 
-**4. OCR Plugin:**
+**4. OCR Plugin**
 OCR plugin is used to extract text from an image so that tourist can take a picture of an image and convert the text in the image to editable text. User can take a picture using camera of the device and select an existing image so that he can extract meaningful text from the image.
 
 ![OCR](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/OCR.png)
@@ -394,28 +394,28 @@ OCR plugin is used to extract text from an image so that tourist can take a pict
 ![conversion](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/conversion.png)
 
 
-**5. Visual Recognition:**
+**5. Visual Recognition**
 Visual Recognition is used to get meaningful insights from an image so that tourist will be able to get useful data from an image like a traffic signal which would be useful for better understanding of various situations. User has to choose a file from the device so that he can get insights from the image.
 
 ![visual detection](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/visual%20detection.png)
 
 ![facial detection](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/facial%20recognition.png)
 
-**6. Translation:**
+**6. Translation**
 This tab is used to translate the text from tourist native language to the preferred language so that the barrier of communication can be overcome with this service in the application.
 
 ![home translate](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/home_translate.png)
 
 ![translate text](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/translate_text.png)
 
-**7. Maps:**
+**7. Maps**
 Maps is used to locate the location of the tourist so that he can find and track the movements without opening any other application for his location.
 
 ![location home](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/home_loc.png)
 
 ![location](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/Location.png)
 
-**8. Speech:**
+**8. Speech**
 Speech tab is used to translate the text that is translated so that the local people can understand.
 
 ![speech](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/Speech.png)
@@ -423,7 +423,7 @@ Speech tab is used to translate the text that is translated so that the local pe
 **Heroku Cloud Deployment**
 The project has been deployed into the Heroku cloud server 
 
-**Heroku Cloud URL: ** 
+**Heroku Cloud URL** 
 [Heroku deployment](https://hidden-garden-97186.herokuapp.com/)
 
 **Augmented Reality**
@@ -436,30 +436,31 @@ Designed, Developed and implemented the Augmented Reality application with Vufor
 
 ![Detection](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/3.png)
 
-**Testing -**
+**Testing**
 
-**Unit Testing:**  
+**Unit Testing**  
 Each and every feature has been validated and is working as expected
 
-**Performance Testing:** 
+**Performance Testing** 
 The performance of the entire project has been evaluated using Yslow tool which has described below
 
 ![Performance](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration3_Images/performance.png)
 
-**Project Management:**
+**Project Management**
 
-**Implementation Status Report:**
+**Implementation Status Report**
 
 **Work Completed:**
 
 **1. Google OCR**
 In the previous iteration we have used Ionic OCR to convert image to text but due to low accuracy, in this iteration we have used Google OCR to convert images to text.
 
-**Responsibility and Time Taken:**
+**Responsibility and Time Taken**
 
 Aravind – Designed, Implemented and tested the OCR image conversion Page (24 days)
 
-**2. Augmented Reality Application: **
+**2. Augmented Reality Application**
+
 Developed Augmented Reality application with Vuforia and Unity. This story should be able to detect the signs and convert them into desired language.
 
 **Responsibility and Time Taken**
@@ -469,7 +470,7 @@ Sharath – Design, Implementation and Testing of the translation page (24 days)
 Describes the integration of Augmented Reality Application with Ionic Framework.
 Aditya -  Design, Implementation and Testing the integration of Augmented Reality (24 days)
 
-**4. Unit & Sanity Testing:* 
+**4. Unit & Sanity Testing**
 Bhanu – Validated all sanity and unit test cases for the entire application (16 days)
 
 **Concerns** 
