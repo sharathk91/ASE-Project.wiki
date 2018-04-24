@@ -309,16 +309,18 @@ Aditya - Designed the class and sequence diagrams.
 
 **Services and API Used:**
 
-• Yandex API for Text to Text language translation.
-• Firebase for storing the details of the user and email authentication.
-• Google OCR plugin for extracting text from image.
-• Google maps API for maps and user location and navigation.
-• Geolocation for getting the user current location.
-• Clarifai for visual detection and getting insights from an image.
-• Google API for text to speech of the translated text.
+1. Yandex API for Text to Text language translation
+2. Firebase for storing the details of the user and email authentication.
+3. Google OCR plugin for extracting text from image.
+4. Google maps API for maps and user location and navigation.
+5. Geolocation for getting the user current location.
+6. Clarifai for visual detection and getting insights from an image.
+7. Google API for text to speech of the translated text.
 
 **Detail Design of Features:**
+
 **Wireframes and Mockups:**
+
 **Below are the screenshots for the wireframes and Mockups:**
 
 1. Login Page
