@@ -305,8 +305,10 @@ Aditya - Designed the class and sequence diagrams.
 
 ![Sprint2 burndown](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/Sprint2%20burndown.png)
 
-**Third Increment Report:**
+**#Iteration3 Report:**
+
 **Services and API Used:**
+
 • Yandex API for Text to Text language translation.
 • Firebase for storing the details of the user and email authentication.
 • Google OCR plugin for extracting text from image.
