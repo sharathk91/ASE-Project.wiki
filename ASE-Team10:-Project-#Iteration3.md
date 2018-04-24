@@ -189,25 +189,25 @@ Created an application using Ionic framework so that the application is runnable
  
 After login into the application tourist will be able to use various services like text to text translation, image prediction, Google Maps and text to speech.
 
-**1. Login Screen:**
+**1. Login Screen**
 
 User will be able to login into the application using email authentication provided by Firebase API.
 
 ![Login](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/login.png)
 
-**2. Registration Screen:**
+**2. Registration Screen**
 
 Registration of a user is done by using by the same login screen, when user provides email and password and clicks register the details will be saved in the Firebase database and the data is fetched when user logins using the email and password set at the time of registration.
 
 ![Register](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/Register.png)
 
-**3. Home Page:** 
+**3. Home Page** 
 
 Home Page contains all the services of the application and tourist can use all the services that are required.
 
 ![](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/home_new.png)
 
-**4. OCR Plugin:**
+**4. OCR Plugin**
 
 OCR plugin is used to extract text from an image so that tourist can take a picture of an image and convert the text in the image to editable text. User can take a picture using camera of the device and select an existing image so that he can extract meaningful text from the image.
 
@@ -219,7 +219,7 @@ OCR plugin is used to extract text from an image so that tourist can take a pict
 
 ![OCR detection](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/OCR%20detection.png)
 
-**5. Visual Recognition:**
+**5. Visual Recognition**
 
 Visual Recognition is used to get meaningful insights from an image so that tourist will be able to get useful data from an image like a traffic signal which would be useful for better understanding of various situations. User has to choose a file from the device so that he can get insights from the image.
 
@@ -227,7 +227,7 @@ Visual Recognition is used to get meaningful insights from an image so that tour
 
 ![visual example](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/Screenshot_20180317-232149.png)
 
-**6. Translation:**
+**6. Translation**
 
 ![](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/translate_1.png)
 
@@ -237,7 +237,7 @@ Visual Recognition is used to get meaningful insights from an image so that tour
 
 This tab is used to translate the text from tourist native language to the preferred language so that the barrier of communication can be overcome with this service in the application.
 
-**7. Maps:**
+**7. Maps**
 
 Maps is used to locate the location of the tourist so that he can find and track the movements without opening any other application for his location.
 
@@ -245,67 +245,67 @@ Maps is used to locate the location of the tourist so that he can find and track
 
 ![Location](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/Location.png)
 
-**8. Speech:**
+**8. Speech**
 
 ![speech](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/speech.png)
 
 Speech tab is used to translate the text that is translated so that the local people can understand.
 
-**Project Management:**
-**Implementation Status Report:**
-**Work Completed:**
+**Project Management**
+**Implementation Status Report**
+**Work Completed**
 
-**1. Login Page:**
+**1. Login Page**
 Login Page is the first page of the application where user will be able to login with his username and password and if the user is new to the application he can register with Firebase email authentication.
 
-**Responsibility and Time Taken:**
+**Responsibility and Time Taken**
 
 Aditya – Designed the Login and Registration Page (5 days)
 Sharath -  Implemented the login and Registration page (5 days)
 Bhanu – Tested the login and Registration page (5 days)
 
-**2. Text to Text Language Translation.**
+**2. Text to Text Language Translation**
 User will selects the source language where he enters the text in the source language selected and he will select the language in which the entered text to be converted.
 
-**Responsibility and Time Taken:**
+**Responsibility and Time Taken**
 
 Aravind – Design, Implementation and Testing of the translation page (5 days).
 
-**3. Architecture and Wireframe Diagrams: Describes the various functionality of the application.**
+**3. Architecture and Wireframe Diagrams: Describes the various functionality of the application**
 
-**4. OCR Plugin: To extract editable text from an image.**
+**4. OCR Plugin: To extract editable text from an image**
 Aditya – Designed the OCR and Camera plugins (5 days)
 Aravind -  Implemented the OCR plugin (5 days)
 Bhanu – Tested OCR Plugin (5 days)
 
-**5. Image Visualization:**
+**5. Image Visualization**
 Aditya – Designed the Visualization of Image Page (5 days)
 Sharath -  Implemented and tested Image Visualization using Clarifai (13 days)
 
-**6. Maps:**
+**6. Maps**
 Aditya – Designed the Google maps page (5 days)
 Aravind -  Implemented the Google Maps (5 days)
 Bhanu – Tested the Maps API (5 days)
 
-**7. Language Conversion API’s:**
+**7. Language Conversion API’s**
 Sharath -  Implemented, Designed and Tested Language Conversion API’s (5 days).
 
-**8. Text to Speech:**
+**8. Text to Speech**
 Aravind - Implemented, Designed and Tested text to speech API(8 days).
 
-**Responsibility and Time Taken:**
+**Responsibility and Time Taken**
 
 Sharath – Designed wireframes, architecture,blueprint and wiki page of the project (5 days)
 Aravind – Created project Documentation.
 
-**9. Class and Sequence Diagrams: Explains the functionality of the application.**
+**9. Class and Sequence Diagrams: Explains the functionality of the application**
 Aditya - Designed the class and sequence diagrams.
 
-**Sprint Burndown Chart:**
+**Sprint Burndown Chart**
 
 ![Sprint2 burndown](https://raw.githubusercontent.com/sharathk91/Team10ASEProject/master/Documentation/Iteration2_Images/Sprint2%20burndown.png)
 
-**#Iteration3 Report:**
+**#Iteration3 Report**
 
 **Services and API Used:**
 
